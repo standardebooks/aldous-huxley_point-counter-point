@@ -31,9 +31,9 @@
 		<dc:title id="title">Point Counter Point</dc:title>
 		<meta property="file-as" refines="#title">Point Counter Point</meta>
 		<dc:subject id="subject-1">Intellectuals--Fiction</dc:subject>
-		<dc:subject id="subject-2">Novelists--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008104758</meta>
+		<dc:subject id="subject-2">Novelists--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008108193</meta>
 		<meta id="collection-1" property="belongs-to-collection">Modern Library’s 100 Best Novels</meta>
